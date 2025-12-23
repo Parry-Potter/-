@@ -1,0 +1,56 @@
+<html>
+    <head>
+        <title>أحسن من أمازون</title>
+        <link rel="stylesheet" href="HTML Style15.css">
+    </head>
+    <body>
+
+    <header>
+        <button id="btn-products">قائمة المشتريات</button>
+        <button id="btn-cart">سلة المشتريات</button>
+        <button id="btn-checkout">إتمام الشراء</button>
+    </header>
+    <main id="main-content">
+        <section id="products" class="active">
+        <h2>المنتجات</h2>
+        <div class="product-list">
+            <div class="product" data-category="الكترونيات">
+            <h3>سماعة بلوتوث</h3>
+            <p>السعر: 150 جنيه</p>
+            <button class="add-to-cart">أضف إلى السلة</button>
+            </div>
+
+            <div class="product" data-category="ملابس">
+            <h3>تيشيرت</h3>
+            <p>السعر: 120 جنيه</p>
+            <button class="add-to-cart">أضف إلى السلة</button>
+            </div>
+
+            <div class="product" data-category="إكسسوارات">
+            <h3>نظارة شمس</h3>
+            <p>السعر: 90 جنيه</p>
+            <button class="add-to-cart">أضف إلى السلة</button>
+            </div>
+
+            <div class="product" data-category="منزل">
+            <h3>مصباح مكتبي</h3>
+            <p>السعر: 200 جنيه</p>
+            <button class="add-to-cart">أضف إلى السلة</button>
+            </div>
+        </div>
+        </section>
+        <section id="cart">
+        <h2>سلة المشتريات</h2>
+        <ul id="cart-items"></ul>
+        </section>
+        <section id="checkout">
+        <h2>إتمام الشراء</h2>
+        <input type="text" id="discount-code" placeholder="أدخل كود الخصم">
+        <button id="apply-discount">تطبيق الخصم</button>
+        <p id="total">الإجمالي: 0 جنيه</p>
+        <button id="finish">إتمام العملية</button>
+        </section>
+    </main>
+    <script src="HTML Main15.js"></script>
+    </body>
+</html>
